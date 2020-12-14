@@ -14,10 +14,10 @@ We have used modern object-oriented design practices and test-driven development
 
 ### What's the Point?
 
-Many existing FITS IO libraries began life as FORTRAN, were ported to C and/or C++ and then maybe had a thin .NET wrapper made for them.
-While there is nothing inherently wrong with those libraries, non-object-oriented code does not usually transfer well to the object oriented world.
-Ports of such code tends to produce clunky interfaces that force the user into a "last century programming paradigm".
-Often they force the developer to focus on the implementation details, which is the opposite of what a good object-oriented design should do.
+Many existing FITS I/O libraries began life in the 1970s in FORTRAN, were later ported to C and then in turn to other languages such as C++ and C#.
+While there is nothing inherently wrong with this and the code is well tested, code that started out in FORTRAN-77 does not usually translate well into modern object oriented languages.
+It tends to produce clunky interfaces that are unwieldy to use and hard to understand. It tends to have an imperative style that encourages poor programming practice and tends to force developers to focus on implementation details instead of abstractions. Often, it does not pass the "Principle of Least Astonishment" test and does not nudge developers into the "pit of success" by making it easy to do the right thing and hard to do the wrong thing.
+
 The point of OOFITS, in essence, is to produce a library that feels more "natural" for use in object oriented systems.
 We hope it is the library that would have been designed if C# had been available from the outset, instead of FORTRAN 77.
 
