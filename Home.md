@@ -15,6 +15,8 @@ The aim is to take this old code, throw it away and start with a clean sheet. We
 In doing this, we strive to use modern analysis and design patterns and techniques.
 We apply the [SOLID principles of object oriented design][solid], test driven development, and other useful best practices.
 
+This project is open source, free and licensed under the [Tigra MIT License][license].
+
 # Get Involved
 
 You are encouraged to participate in any way you feel able. We will not insult you by telling you to "write the documentation". If you see something that needs doing, just check out the code and get cracking. It would be helpful if you create a tracking issue or pull request so that everyone knows what's being worked on.
@@ -24,9 +26,13 @@ We use the [Git Flow branching strategy][gitflow], but you don't have to (althou
 Your contributions should be via a pull request targetting the `develop` branch.
 Once your code is merged into `develop`, it will eventually make its way onto a `release/*` brach in a beta release and then finally to `master` in the next production release.
 
-You can work any way you like, but we recommend working on one thing at a time in a feature branch (`feature/*`). Once you have a feature branch in your own fork of the repository, consider opening a draft pull request straight away. That way, everyone has visibility of your progress and our build server can pick up and build your changes and run the unit tests against your changes.
+You can work any way you like, but we recommend working on one thing at a time in a feature branch (`feature/*`). Once you have a feature branch in your own fork of the repository, consider opening a draft pull request straight away as soon as you make your first commit. That way, everyone has visibility of your progress and our build server can pick up and build your code and run the unit tests against your changes.
 
-All contributions to this project are irrevocably committed and become a part of the project and licensed under the [MIT license][license]. Please be sure you are comfortable with that before contributing code as you cannot take it back later.
+<blockquote>
+All contributions to this project are irrevocably committed and become a part of the project and licensed under the project license in perpetuity.
+By making a pull request to the project, you are agreeing to this.
+Please be sure you are comfortable with that before contributing code as you cannot take it back later.
+</blockquote>
 
 Don't forget to add yourself to the `Contributors.md` file in the wiki.
 
