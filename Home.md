@@ -1,5 +1,7 @@
 # Object Oriented Astronomy
 
+![Object Oriented Astronomy](images/TA.OOA.png)
+
 Welcome to the Object Oriented Astronomy project.
 
 The purpose of this project is to create modern, object oriented utilities for use by astronomers.
